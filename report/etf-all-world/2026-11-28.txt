@@ -1,0 +1,23 @@
+REPORT TECNICO — Vanguard FTSE All-World (VWCE.MI)
+Dati al 2026-11-27 · generato il 28/11/2026 16:21
+====================================================
+
+Prezzo di chiusura   165.47 EUR
+RSI (14)             48.28
+Media mobile 20gg    166.25
+Media mobile 50gg    169.03
+Media mobile 200gg   161.48
+Volume oggi          169,518
+Volume medio 20gg    73,970
+
+LETTURA DELLE CONDIZIONI TECNICHE
+----------------------------------------------------
+• RSI a 48.28: zona neutra.
+• Media 20gg (166.25) sotto la media 50gg (169.03): tendenza di breve debole.
+• Prezzo sopra la media 200gg (161.48): quadro di lungo costruttivo.
+• Volume oggi (169,518) oltre +50% sulla media 20gg (73,970): partecipazione anomala.
+• Ancora sotto la resistenza dei 60gg (173.55), a circa 4.9% di distanza.
+
+----------------------------------------------------
+Questo report descrive condizioni tecniche a scopo di studio.
+Non è un consiglio di investimento né un segnale operativo.

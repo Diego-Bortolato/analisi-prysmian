@@ -1,21 +1,21 @@
 REPORT TECNICO — Prysmian (PRY.MI)
-Dati al 2026-11-27 · generato il 28/11/2026 16:21
+Dati al 2026-12-04 · generato il 05/12/2026 16:27
 ====================================================
 
-Prezzo di chiusura   101.15 EUR
-RSI (14)             44.83
-Media mobile 20gg    105.09
-Media mobile 50gg    112.38
-Media mobile 200gg   122.23
-Volume oggi          1,089,442
-Volume medio 20gg    1,301,040
+Prezzo di chiusura   106.85 EUR
+RSI (14)             50.27
+Media mobile 20gg    105.56
+Media mobile 50gg    110.6
+Media mobile 200gg   122.48
+Volume oggi          1,234,194
+Volume medio 20gg    1,247,799
 
 LETTURA DELLE CONDIZIONI TECNICHE
 ----------------------------------------------------
-• RSI a 44.83: zona neutra.
-• Media 20gg (105.09) sotto la media 50gg (112.38): tendenza di breve debole.
-• Prezzo sotto la media 200gg (122.23): quadro di lungo sotto pressione.
-• Ancora sotto la resistenza dei 60gg (130.4), a circa 28.9% di distanza.
+• RSI a 50.27: zona neutra.
+• Media 20gg (105.56) sotto la media 50gg (110.6): tendenza di breve debole.
+• Prezzo sotto la media 200gg (122.48): quadro di lungo sotto pressione.
+• Ancora sotto la resistenza dei 60gg (130.4), a circa 22.0% di distanza.
 
 ----------------------------------------------------
 Questo report descrive condizioni tecniche a scopo di studio.

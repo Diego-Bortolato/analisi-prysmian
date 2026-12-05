@@ -1,0 +1,22 @@
+REPORT TECNICO — iShares MSCI Global Semiconductors (SEC0.DE)
+Dati al 2026-12-04 · generato il 05/12/2026 16:27
+====================================================
+
+Prezzo di chiusura   14.45 EUR
+RSI (14)             47.87
+Media mobile 20gg    14.37
+Media mobile 50gg    16.17
+Media mobile 200gg   16.03
+Volume oggi          762,089
+Volume medio 20gg    1,016,513
+
+LETTURA DELLE CONDIZIONI TECNICHE
+----------------------------------------------------
+• RSI a 47.87: zona neutra.
+• Media 20gg (14.37) sotto la media 50gg (16.17): tendenza di breve debole.
+• Prezzo sotto la media 200gg (16.03): quadro di lungo sotto pressione.
+• Ancora sotto la resistenza dei 60gg (19.75), a circa 36.7% di distanza.
+
+----------------------------------------------------
+Questo report descrive condizioni tecniche a scopo di studio.
+Non è un consiglio di investimento né un segnale operativo.
